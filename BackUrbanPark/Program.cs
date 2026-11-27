@@ -1,4 +1,5 @@
-﻿using BackUrbanPark.Repository;
+﻿using BackUrbanPark.Model;
+using BackUrbanPark.Repository;
 
 namespace BackUrbanPark
 {
@@ -6,7 +7,7 @@ namespace BackUrbanPark
     {
         static void Main(string[] args)
         {
-            Banco.TestarConexao();
+          
         }
     }
 }
