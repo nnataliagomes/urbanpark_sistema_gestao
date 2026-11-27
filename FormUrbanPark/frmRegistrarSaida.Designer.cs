@@ -30,10 +30,10 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmRegistrarSaida));
             pnlCabecalho = new Panel();
+            picLogoCabecalho = new PictureBox();
             lblSubtitulo2 = new Label();
             label4 = new Label();
             label3 = new Label();
-            lblUrbanPark = new Label();
             lblTitulo2 = new Label();
             grpBuscarVeiculo = new GroupBox();
             btnBuscarPorPlaca = new Button();
@@ -47,52 +47,62 @@
             txtNomeCliente = new TextBox();
             lblCliente = new Label();
             grpMovimentacao = new GroupBox();
+            dtInfoHrSaida = new DateTimePicker();
             lblHoraSaida = new Label();
             dtInfoDtSaida = new DateTimePicker();
             lblDataSaida = new Label();
             lblDataHoraEntrada = new Label();
             txtDtHoraEntrada = new MaskedTextBox();
             grpCalculo = new GroupBox();
-            lblValorAPagar = new Label();
+            txtTarifaVigente = new MaskedTextBox();
             lblTarifaVigente = new Label();
             lblTempoPermanencia = new Label();
             txtInfoTempoPermanencia = new MaskedTextBox();
-            txtTarifaVigente = new MaskedTextBox();
+            lblValorAPagar = new Label();
             btnRegistrarSaida = new Button();
             btnCancelar = new Button();
-            dtInfoHrSaida = new DateTimePicker();
             txtValorAPagar = new MaskedTextBox();
-            picLogoCabecalho = new PictureBox();
             pnlValorAPagar = new Panel();
+            lblcabecalho = new Label();
             pnlCabecalho.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).BeginInit();
             grpBuscarVeiculo.SuspendLayout();
             grpDadosVeiculo.SuspendLayout();
             grpMovimentacao.SuspendLayout();
             grpCalculo.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).BeginInit();
             pnlValorAPagar.SuspendLayout();
             SuspendLayout();
             // 
             // pnlCabecalho
             // 
             pnlCabecalho.BackColor = SystemColors.Highlight;
+            pnlCabecalho.Controls.Add(lblcabecalho);
             pnlCabecalho.Controls.Add(picLogoCabecalho);
             pnlCabecalho.Controls.Add(lblSubtitulo2);
             pnlCabecalho.Controls.Add(label4);
             pnlCabecalho.Controls.Add(label3);
-            pnlCabecalho.Controls.Add(lblUrbanPark);
             pnlCabecalho.Controls.Add(lblTitulo2);
             pnlCabecalho.Location = new Point(2, 1);
             pnlCabecalho.Name = "pnlCabecalho";
             pnlCabecalho.Size = new Size(795, 70);
             pnlCabecalho.TabIndex = 1;
             // 
+            // picLogoCabecalho
+            // 
+            picLogoCabecalho.Image = (Image)resources.GetObject("picLogoCabecalho.Image");
+            picLogoCabecalho.Location = new Point(0, 0);
+            picLogoCabecalho.Name = "picLogoCabecalho";
+            picLogoCabecalho.Size = new Size(87, 70);
+            picLogoCabecalho.SizeMode = PictureBoxSizeMode.StretchImage;
+            picLogoCabecalho.TabIndex = 4;
+            picLogoCabecalho.TabStop = false;
+            // 
             // lblSubtitulo2
             // 
             lblSubtitulo2.AutoSize = true;
             lblSubtitulo2.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSubtitulo2.ForeColor = SystemColors.ButtonHighlight;
-            lblSubtitulo2.Location = new Point(292, 45);
+            lblSubtitulo2.Location = new Point(325, 45);
             lblSubtitulo2.Name = "lblSubtitulo2";
             lblSubtitulo2.Size = new Size(234, 17);
             lblSubtitulo2.TabIndex = 2;
@@ -103,7 +113,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(252, 29);
+            label4.Location = new Point(285, 29);
             label4.Name = "label4";
             label4.Size = new Size(26, 37);
             label4.TabIndex = 3;
@@ -114,29 +124,18 @@
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(252, -7);
+            label3.Location = new Point(285, -7);
             label3.Name = "label3";
             label3.Size = new Size(26, 37);
             label3.TabIndex = 2;
             label3.Text = "|";
-            // 
-            // lblUrbanPark
-            // 
-            lblUrbanPark.AutoSize = true;
-            lblUrbanPark.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblUrbanPark.ForeColor = SystemColors.ButtonHighlight;
-            lblUrbanPark.Location = new Point(93, 0);
-            lblUrbanPark.Name = "lblUrbanPark";
-            lblUrbanPark.Size = new Size(153, 37);
-            lblUrbanPark.TabIndex = 2;
-            lblUrbanPark.Text = "UrbanPark";
             // 
             // lblTitulo2
             // 
             lblTitulo2.AutoSize = true;
             lblTitulo2.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTitulo2.ForeColor = Color.White;
-            lblTitulo2.Location = new Point(287, 0);
+            lblTitulo2.Location = new Point(320, 0);
             lblTitulo2.Name = "lblTitulo2";
             lblTitulo2.Size = new Size(211, 37);
             lblTitulo2.TabIndex = 1;
@@ -275,6 +274,17 @@
             grpMovimentacao.TabStop = false;
             grpMovimentacao.Text = "Movimentação";
             // 
+            // dtInfoHrSaida
+            // 
+            dtInfoHrSaida.CalendarFont = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dtInfoHrSaida.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dtInfoHrSaida.Format = DateTimePickerFormat.Short;
+            dtInfoHrSaida.Location = new Point(333, 98);
+            dtInfoHrSaida.Name = "dtInfoHrSaida";
+            dtInfoHrSaida.Size = new Size(99, 25);
+            dtInfoHrSaida.TabIndex = 12;
+            dtInfoHrSaida.Value = new DateTime(2026, 11, 26, 11, 18, 13, 0);
+            // 
             // lblHoraSaida
             // 
             lblHoraSaida.AutoSize = true;
@@ -342,17 +352,13 @@
             grpCalculo.TabStop = false;
             grpCalculo.Text = "Cálculo do Estacionamento";
             // 
-            // lblValorAPagar
+            // txtTarifaVigente
             // 
-            lblValorAPagar.AutoSize = true;
-            lblValorAPagar.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblValorAPagar.ForeColor = Color.FromArgb(20, 30, 20);
-            lblValorAPagar.Location = new Point(18, 11);
-            lblValorAPagar.Name = "lblValorAPagar";
-            lblValorAPagar.Size = new Size(148, 30);
-            lblValorAPagar.TabIndex = 11;
-            lblValorAPagar.Text = "Valor a Pagar:";
-            lblValorAPagar.Click += label2_Click;
+            txtTarifaVigente.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtTarifaVigente.Location = new Point(189, 66);
+            txtTarifaVigente.Name = "txtTarifaVigente";
+            txtTarifaVigente.Size = new Size(205, 25);
+            txtTarifaVigente.TabIndex = 12;
             // 
             // lblTarifaVigente
             // 
@@ -384,13 +390,17 @@
             txtInfoTempoPermanencia.Size = new Size(205, 25);
             txtInfoTempoPermanencia.TabIndex = 6;
             // 
-            // txtTarifaVigente
+            // lblValorAPagar
             // 
-            txtTarifaVigente.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtTarifaVigente.Location = new Point(189, 66);
-            txtTarifaVigente.Name = "txtTarifaVigente";
-            txtTarifaVigente.Size = new Size(205, 25);
-            txtTarifaVigente.TabIndex = 12;
+            lblValorAPagar.AutoSize = true;
+            lblValorAPagar.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblValorAPagar.ForeColor = Color.FromArgb(20, 30, 20);
+            lblValorAPagar.Location = new Point(18, 11);
+            lblValorAPagar.Name = "lblValorAPagar";
+            lblValorAPagar.Size = new Size(148, 30);
+            lblValorAPagar.TabIndex = 11;
+            lblValorAPagar.Text = "Valor a Pagar:";
+            lblValorAPagar.Click += label2_Click;
             // 
             // btnRegistrarSaida
             // 
@@ -420,17 +430,6 @@
             btnCancelar.TextAlign = ContentAlignment.MiddleRight;
             btnCancelar.UseVisualStyleBackColor = true;
             // 
-            // dtInfoHrSaida
-            // 
-            dtInfoHrSaida.CalendarFont = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dtInfoHrSaida.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dtInfoHrSaida.Format = DateTimePickerFormat.Short;
-            dtInfoHrSaida.Location = new Point(333, 98);
-            dtInfoHrSaida.Name = "dtInfoHrSaida";
-            dtInfoHrSaida.Size = new Size(99, 25);
-            dtInfoHrSaida.TabIndex = 12;
-            dtInfoHrSaida.Value = new DateTime(2026, 11, 26, 11, 18, 13, 0);
-            // 
             // txtValorAPagar
             // 
             txtValorAPagar.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
@@ -438,16 +437,6 @@
             txtValorAPagar.Name = "txtValorAPagar";
             txtValorAPagar.Size = new Size(205, 33);
             txtValorAPagar.TabIndex = 13;
-            // 
-            // picLogoCabecalho
-            // 
-            picLogoCabecalho.Image = (Image)resources.GetObject("picLogoCabecalho.Image");
-            picLogoCabecalho.Location = new Point(0, 0);
-            picLogoCabecalho.Name = "picLogoCabecalho";
-            picLogoCabecalho.Size = new Size(87, 70);
-            picLogoCabecalho.SizeMode = PictureBoxSizeMode.StretchImage;
-            picLogoCabecalho.TabIndex = 4;
-            picLogoCabecalho.TabStop = false;
             // 
             // pnlValorAPagar
             // 
@@ -459,6 +448,17 @@
             pnlValorAPagar.Name = "pnlValorAPagar";
             pnlValorAPagar.Size = new Size(441, 55);
             pnlValorAPagar.TabIndex = 14;
+            // 
+            // lblcabecalho
+            // 
+            lblcabecalho.AutoSize = true;
+            lblcabecalho.Font = new Font("Tahoma", 26.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblcabecalho.ForeColor = SystemColors.ButtonHighlight;
+            lblcabecalho.Location = new Point(104, 13);
+            lblcabecalho.Name = "lblcabecalho";
+            lblcabecalho.Size = new Size(178, 42);
+            lblcabecalho.TabIndex = 5;
+            lblcabecalho.Text = "UrbanPark";
             // 
             // frmRegistrarSaida
             // 
@@ -477,6 +477,7 @@
             Text = "frmRegistrarSaida";
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).EndInit();
             grpBuscarVeiculo.ResumeLayout(false);
             grpBuscarVeiculo.PerformLayout();
             grpDadosVeiculo.ResumeLayout(false);
@@ -485,7 +486,6 @@
             grpMovimentacao.PerformLayout();
             grpCalculo.ResumeLayout(false);
             grpCalculo.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).EndInit();
             pnlValorAPagar.ResumeLayout(false);
             pnlValorAPagar.PerformLayout();
             ResumeLayout(false);
@@ -497,7 +497,6 @@
         private Label lblSubtitulo2;
         private Label label4;
         private Label label3;
-        private Label lblUrbanPark;
         private Label lblTitulo2;
         private GroupBox grpBuscarVeiculo;
         private Button btnBuscarPorPlaca;
@@ -528,5 +527,6 @@
         private MaskedTextBox txtValorAPagar;
         private PictureBox picLogoCabecalho;
         private Panel pnlValorAPagar;
+        private Label lblcabecalho;
     }
 }

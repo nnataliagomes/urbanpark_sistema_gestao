@@ -27,12 +27,14 @@ namespace FormUrbanPark
 
         private void carregarDadosEMontarVisualizacao()
         {
-            List<Vaga> listaDeVagas = VagaRepository.ListarTodas();
+
+            List<Vaga> listaDevagas = VagaRepository.ListarTodas();
 
             flwCardVagas.Controls.Clear();
 
-            foreach (Vaga vaga in listaDeVagas)
+            foreach (Vaga vaga in listaDevagas)
             {
+
                 string strNumeroVaga = vaga.Numero_vaga.ToString();
                 StatusVaga statusVaga = Enum.Parse<StatusVaga>(vaga.TipoStatus.ToString());
                 int idVaga = vaga.Id;
@@ -43,8 +45,45 @@ namespace FormUrbanPark
                 cardVaga.StatusVaga = statusVaga;
                 cardVaga.NumeroVaga = strNumeroVaga;
 
+                cardVaga.CardClicado += cardVaga_click;
+
                 flwCardVagas.Controls.Add(cardVaga);
             }
+        }
+
+        public void cardVaga_click(object sender, EventArgs e)
+        {
+            ctrStatusVagas cardSelecionado = (ctrStatusVagas)sender;
+
+            if(cardSelecionado.StatusVaga == StatusVaga.Livre)
+            {
+                frmRegistrarEntrada frmRegistrarEntrada = new frmRegistrarEntrada(cardSelecionado.NumeroVaga, cardSelecionado.IdVaga);
+
+                frmRegistrarEntrada.ShowDialog();
+
+            }else
+            {
+                frmRegistrarSaida frmRegistrarSaida = new frmRegistrarSaida();
+                frmRegistrarSaida.ShowDialog();
+            }
+        }
+
+
+        private void flwCardVagas_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_MouseHover(object sender, EventArgs e)
+        {
+            Button b = (Button)sender;
+
+            MessageBox.Show(b.Text);
         }
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace FormUrbanPark
 {
-    partial class RegistrarEntrada
+    partial class frmRegistrarEntrada
     {
         /// <summary>
         /// Required designer variable.
@@ -28,8 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(RegistrarEntrada));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmRegistrarEntrada));
             pnlCabecalho = new Panel();
+            picLogoCabecalho = new PictureBox();
             lblSubtitulo = new Label();
             label4 = new Label();
             label3 = new Label();
@@ -53,12 +54,11 @@
             lblVagaSelecionada = new Label();
             btnRegistrarEntrada = new Button();
             btnCancelar = new Button();
-            picLogoCabecalho = new PictureBox();
             pnlCabecalho.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).BeginInit();
             grpBuscarVeiculo.SuspendLayout();
             grpDadosVeiculo.SuspendLayout();
             grpMovimentacao.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).BeginInit();
             SuspendLayout();
             // 
             // pnlCabecalho
@@ -75,12 +75,22 @@
             pnlCabecalho.Size = new Size(795, 70);
             pnlCabecalho.TabIndex = 0;
             // 
+            // picLogoCabecalho
+            // 
+            picLogoCabecalho.Image = (Image)resources.GetObject("picLogoCabecalho.Image");
+            picLogoCabecalho.Location = new Point(0, 0);
+            picLogoCabecalho.Name = "picLogoCabecalho";
+            picLogoCabecalho.Size = new Size(100, 70);
+            picLogoCabecalho.SizeMode = PictureBoxSizeMode.StretchImage;
+            picLogoCabecalho.TabIndex = 15;
+            picLogoCabecalho.TabStop = false;
+            // 
             // lblSubtitulo
             // 
             lblSubtitulo.AutoSize = true;
             lblSubtitulo.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSubtitulo.ForeColor = SystemColors.ButtonHighlight;
-            lblSubtitulo.Location = new Point(291, 43);
+            lblSubtitulo.Location = new Point(323, 43);
             lblSubtitulo.Name = "lblSubtitulo";
             lblSubtitulo.Size = new Size(220, 17);
             lblSubtitulo.TabIndex = 2;
@@ -91,7 +101,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(252, 29);
+            label4.Location = new Point(284, 29);
             label4.Name = "label4";
             label4.Size = new Size(26, 37);
             label4.TabIndex = 3;
@@ -102,7 +112,7 @@
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(252, -7);
+            label3.Location = new Point(284, -7);
             label3.Name = "label3";
             label3.Size = new Size(26, 37);
             label3.TabIndex = 2;
@@ -111,26 +121,24 @@
             // lblcabecalho
             // 
             lblcabecalho.AutoSize = true;
-            lblcabecalho.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblcabecalho.Font = new Font("Tahoma", 26.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblcabecalho.ForeColor = SystemColors.ButtonHighlight;
-            lblcabecalho.Location = new Point(98, 0);
+            lblcabecalho.Location = new Point(106, 12);
             lblcabecalho.Name = "lblcabecalho";
-            lblcabecalho.Size = new Size(153, 37);
+            lblcabecalho.Size = new Size(178, 42);
             lblcabecalho.TabIndex = 2;
             lblcabecalho.Text = "UrbanPark";
-            lblcabecalho.Click += label2_Click;
             // 
             // lblTitulo
             // 
             lblTitulo.AutoSize = true;
             lblTitulo.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTitulo.ForeColor = SystemColors.ButtonHighlight;
-            lblTitulo.Location = new Point(287, 0);
+            lblTitulo.Location = new Point(319, 0);
             lblTitulo.Name = "lblTitulo";
             lblTitulo.Size = new Size(240, 37);
             lblTitulo.TabIndex = 1;
             lblTitulo.Text = "Registrar Entrada";
-            lblTitulo.Click += label1_Click;
             // 
             // grpBuscarVeiculo
             // 
@@ -158,7 +166,7 @@
             btnBuscarPorPlaca.TabIndex = 7;
             btnBuscarPorPlaca.Text = "Buscar por Placa";
             btnBuscarPorPlaca.UseVisualStyleBackColor = true;
-            btnBuscarPorPlaca.Click += button1_Click;
+            btnBuscarPorPlaca.Click += btnBuscarPorPlaca_Click;
             // 
             // mskPlacaVeiculo
             // 
@@ -290,7 +298,6 @@
             lblDataEntrada.Size = new Size(106, 17);
             lblDataEntrada.TabIndex = 7;
             lblDataEntrada.Text = "Data de Entrada";
-            lblDataEntrada.Click += label5_Click;
             // 
             // txtVagaSelecionada
             // 
@@ -309,7 +316,6 @@
             lblVagaSelecionada.Size = new Size(112, 17);
             lblVagaSelecionada.TabIndex = 5;
             lblVagaSelecionada.Text = "Vaga Selecionada";
-            lblVagaSelecionada.Click += lblVagaSelecionada_Click;
             // 
             // btnRegistrarEntrada
             // 
@@ -339,17 +345,7 @@
             btnCancelar.TextAlign = ContentAlignment.MiddleRight;
             btnCancelar.UseVisualStyleBackColor = true;
             // 
-            // picLogoCabecalho
-            // 
-            picLogoCabecalho.Image = (Image)resources.GetObject("picLogoCabecalho.Image");
-            picLogoCabecalho.Location = new Point(0, 0);
-            picLogoCabecalho.Name = "picLogoCabecalho";
-            picLogoCabecalho.Size = new Size(100, 70);
-            picLogoCabecalho.SizeMode = PictureBoxSizeMode.StretchImage;
-            picLogoCabecalho.TabIndex = 15;
-            picLogoCabecalho.TabStop = false;
-            // 
-            // RegistrarEntrada
+            // frmRegistrarEntrada
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -361,17 +357,18 @@
             Controls.Add(grpDadosVeiculo);
             Controls.Add(grpBuscarVeiculo);
             Controls.Add(pnlCabecalho);
-            Name = "RegistrarEntrada";
+            Name = "frmRegistrarEntrada";
             Text = "RegistrarEntrada";
+            Load += frmRegistrarEntrada_Load;
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).EndInit();
             grpBuscarVeiculo.ResumeLayout(false);
             grpBuscarVeiculo.PerformLayout();
             grpDadosVeiculo.ResumeLayout(false);
             grpDadosVeiculo.PerformLayout();
             grpMovimentacao.ResumeLayout(false);
             grpMovimentacao.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).EndInit();
             ResumeLayout(false);
         }
 
