@@ -214,16 +214,18 @@
             // 
             // txtCorModelo
             // 
+            txtCorModelo.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             txtCorModelo.Location = new Point(117, 142);
             txtCorModelo.Name = "txtCorModelo";
-            txtCorModelo.Size = new Size(199, 33);
+            txtCorModelo.Size = new Size(199, 29);
             txtCorModelo.TabIndex = 9;
             // 
             // txtNomeCliente
             // 
+            txtNomeCliente.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             txtNomeCliente.Location = new Point(117, 64);
             txtNomeCliente.Name = "txtNomeCliente";
-            txtNomeCliente.Size = new Size(199, 33);
+            txtNomeCliente.Size = new Size(199, 29);
             txtNomeCliente.TabIndex = 8;
             // 
             // lblCliente
@@ -262,9 +264,10 @@
             dtInfoHrEntrada.Format = DateTimePickerFormat.Custom;
             dtInfoHrEntrada.Location = new Point(172, 142);
             dtInfoHrEntrada.Name = "dtInfoHrEntrada";
+            dtInfoHrEntrada.ShowUpDown = true;
             dtInfoHrEntrada.Size = new Size(213, 25);
             dtInfoHrEntrada.TabIndex = 10;
-            dtInfoHrEntrada.Value = new DateTime(2026, 11, 26, 11, 18, 13, 0);
+            dtInfoHrEntrada.Value = new DateTime(2026, 11, 30, 8, 28, 32, 0);
             // 
             // dtInfoDtEntrada
             // 
@@ -275,7 +278,7 @@
             dtInfoDtEntrada.Name = "dtInfoDtEntrada";
             dtInfoDtEntrada.Size = new Size(213, 25);
             dtInfoDtEntrada.TabIndex = 9;
-            dtInfoDtEntrada.Value = new DateTime(2026, 11, 26, 11, 18, 13, 0);
+            dtInfoDtEntrada.Value = new DateTime(2026, 11, 30, 0, 0, 0, 0);
             // 
             // lblHoraEntrada
             // 
@@ -331,6 +334,7 @@
             btnRegistrarEntrada.Text = "Registrar Entrada";
             btnRegistrarEntrada.TextAlign = ContentAlignment.MiddleRight;
             btnRegistrarEntrada.UseVisualStyleBackColor = false;
+            btnRegistrarEntrada.Click += btnRegistrarEntrada_Click;
             // 
             // btnCancelar
             // 
@@ -357,6 +361,7 @@
             Controls.Add(grpDadosVeiculo);
             Controls.Add(grpBuscarVeiculo);
             Controls.Add(pnlCabecalho);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmRegistrarEntrada";
             Text = "RegistrarEntrada";
             Load += frmRegistrarEntrada_Load;

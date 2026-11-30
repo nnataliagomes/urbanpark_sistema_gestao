@@ -55,13 +55,19 @@ namespace FormUrbanPark
         {
             ctrStatusVagas cardSelecionado = (ctrStatusVagas)sender;
 
-            if(cardSelecionado.StatusVaga == StatusVaga.Livre)
+            if (cardSelecionado.StatusVaga == StatusVaga.Livre)
             {
-                frmRegistrarEntrada frmRegistrarEntrada = new frmRegistrarEntrada(cardSelecionado.NumeroVaga, cardSelecionado.IdVaga);
+                frmRegistrarEntrada frmEntrada = new frmRegistrarEntrada(cardSelecionado.NumeroVaga, cardSelecionado.IdVaga);
 
-                frmRegistrarEntrada.ShowDialog();
+                if (frmEntrada.ShowDialog() == DialogResult.OK)
+                {
+                    carregarDadosEMontarVisualizacao();
 
-            }else
+                }
+
+
+            }
+            else
             {
                 frmRegistrarSaida frmRegistrarSaida = new frmRegistrarSaida();
                 frmRegistrarSaida.ShowDialog();

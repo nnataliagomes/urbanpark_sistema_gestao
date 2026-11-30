@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmRegistrarSaida));
             pnlCabecalho = new Panel();
+            lblcabecalho = new Label();
             picLogoCabecalho = new PictureBox();
             lblSubtitulo2 = new Label();
             label4 = new Label();
@@ -63,7 +64,6 @@
             btnCancelar = new Button();
             txtValorAPagar = new MaskedTextBox();
             pnlValorAPagar = new Panel();
-            lblcabecalho = new Label();
             pnlCabecalho.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).BeginInit();
             grpBuscarVeiculo.SuspendLayout();
@@ -86,6 +86,17 @@
             pnlCabecalho.Name = "pnlCabecalho";
             pnlCabecalho.Size = new Size(795, 70);
             pnlCabecalho.TabIndex = 1;
+            // 
+            // lblcabecalho
+            // 
+            lblcabecalho.AutoSize = true;
+            lblcabecalho.Font = new Font("Tahoma", 26.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblcabecalho.ForeColor = SystemColors.ButtonHighlight;
+            lblcabecalho.Location = new Point(104, 13);
+            lblcabecalho.Name = "lblcabecalho";
+            lblcabecalho.Size = new Size(178, 42);
+            lblcabecalho.TabIndex = 5;
+            lblcabecalho.Text = "UrbanPark";
             // 
             // picLogoCabecalho
             // 
@@ -283,7 +294,7 @@
             dtInfoHrSaida.Name = "dtInfoHrSaida";
             dtInfoHrSaida.Size = new Size(99, 25);
             dtInfoHrSaida.TabIndex = 12;
-            dtInfoHrSaida.Value = new DateTime(2026, 11, 26, 11, 18, 13, 0);
+            dtInfoHrSaida.Value = new DateTime(2026, 11, 30, 8, 28, 4, 0);
             // 
             // lblHoraSaida
             // 
@@ -305,7 +316,7 @@
             dtInfoDtSaida.Name = "dtInfoDtSaida";
             dtInfoDtSaida.Size = new Size(99, 25);
             dtInfoDtSaida.TabIndex = 9;
-            dtInfoDtSaida.Value = new DateTime(2026, 11, 26, 11, 18, 13, 0);
+            dtInfoDtSaida.Value = new DateTime(2026, 11, 30, 0, 0, 0, 0);
             // 
             // lblDataSaida
             // 
@@ -448,17 +459,6 @@
             pnlValorAPagar.Name = "pnlValorAPagar";
             pnlValorAPagar.Size = new Size(441, 55);
             pnlValorAPagar.TabIndex = 14;
-            // 
-            // lblcabecalho
-            // 
-            lblcabecalho.AutoSize = true;
-            lblcabecalho.Font = new Font("Tahoma", 26.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblcabecalho.ForeColor = SystemColors.ButtonHighlight;
-            lblcabecalho.Location = new Point(104, 13);
-            lblcabecalho.Name = "lblcabecalho";
-            lblcabecalho.Size = new Size(178, 42);
-            lblcabecalho.TabIndex = 5;
-            lblcabecalho.Text = "UrbanPark";
             // 
             // frmRegistrarSaida
             // 
