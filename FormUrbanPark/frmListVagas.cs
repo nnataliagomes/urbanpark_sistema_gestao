@@ -62,15 +62,22 @@ namespace FormUrbanPark
                 if (frmEntrada.ShowDialog() == DialogResult.OK)
                 {
                     carregarDadosEMontarVisualizacao();
-
                 }
 
 
             }
             else
             {
-                frmRegistrarSaida frmRegistrarSaida = new frmRegistrarSaida();
-                frmRegistrarSaida.ShowDialog();
+                frmRegistrarSaida frmRegistrarSaida = new frmRegistrarSaida(
+                    
+                    cardSelecionado.NumeroVaga,
+                    cardSelecionado.IdVaga
+                    );
+
+                if (frmRegistrarSaida.ShowDialog() == DialogResult.OK) 
+                {
+                    carregarDadosEMontarVisualizacao();
+                }
             }
         }
 

@@ -84,7 +84,7 @@ namespace FormUrbanPark
                 .AddSeconds(dtInfoHrEntrada.Value.Second);
 
             MessageBox.Show(dataHoraEntrada.ToString());
-            0
+            
             int idVeiculo = dadosVeiculo.IdVeiculo;
             int idVaga = this.idVaga;
             int idFuncionario = 3;

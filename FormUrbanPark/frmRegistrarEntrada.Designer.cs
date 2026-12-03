@@ -32,8 +32,6 @@
             pnlCabecalho = new Panel();
             picLogoCabecalho = new PictureBox();
             lblSubtitulo = new Label();
-            label4 = new Label();
-            label3 = new Label();
             lblcabecalho = new Label();
             lblTitulo = new Label();
             grpBuscarVeiculo = new GroupBox();
@@ -54,6 +52,7 @@
             lblVagaSelecionada = new Label();
             btnRegistrarEntrada = new Button();
             btnCancelar = new Button();
+            label3 = new Label();
             pnlCabecalho.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picLogoCabecalho).BeginInit();
             grpBuscarVeiculo.SuspendLayout();
@@ -64,10 +63,9 @@
             // pnlCabecalho
             // 
             pnlCabecalho.BackColor = SystemColors.Highlight;
+            pnlCabecalho.Controls.Add(label3);
             pnlCabecalho.Controls.Add(picLogoCabecalho);
             pnlCabecalho.Controls.Add(lblSubtitulo);
-            pnlCabecalho.Controls.Add(label4);
-            pnlCabecalho.Controls.Add(label3);
             pnlCabecalho.Controls.Add(lblcabecalho);
             pnlCabecalho.Controls.Add(lblTitulo);
             pnlCabecalho.Location = new Point(3, 2);
@@ -90,33 +88,11 @@
             lblSubtitulo.AutoSize = true;
             lblSubtitulo.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSubtitulo.ForeColor = SystemColors.ButtonHighlight;
-            lblSubtitulo.Location = new Point(323, 43);
+            lblSubtitulo.Location = new Point(324, 43);
             lblSubtitulo.Name = "lblSubtitulo";
             lblSubtitulo.Size = new Size(220, 17);
             lblSubtitulo.TabIndex = 2;
             lblSubtitulo.Text = "Iniciar a movimentação do veículo";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(284, 29);
-            label4.Name = "label4";
-            label4.Size = new Size(26, 37);
-            label4.TabIndex = 3;
-            label4.Text = "|";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(284, -7);
-            label3.Name = "label3";
-            label3.Size = new Size(26, 37);
-            label3.TabIndex = 2;
-            label3.Text = "|";
             // 
             // lblcabecalho
             // 
@@ -349,6 +325,17 @@
             btnCancelar.TextAlign = ContentAlignment.MiddleRight;
             btnCancelar.UseVisualStyleBackColor = true;
             // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI Semibold", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = SystemColors.ButtonHighlight;
+            label3.Location = new Point(283, -4);
+            label3.Name = "label3";
+            label3.Size = new Size(41, 65);
+            label3.TabIndex = 16;
+            label3.Text = "|";
+            // 
             // frmRegistrarEntrada
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -383,8 +370,6 @@
         private Label lblTitulo;
         private Label lblcabecalho;
         private Label lblSubtitulo;
-        private Label label4;
-        private Label label3;
         private GroupBox grpBuscarVeiculo;
         private Label label1;
         private Button btnBuscarPorPlaca;
@@ -404,5 +389,6 @@
         private Button btnRegistrarEntrada;
         private Button btnCancelar;
         private PictureBox picLogoCabecalho;
+        private Label label3;
     }
 }
